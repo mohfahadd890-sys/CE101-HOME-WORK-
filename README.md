@@ -5,7 +5,7 @@ Problem: https://leetcode.com/problems/best-time-to-buy-and-sell-stock/
 
 Compile and run:
 gcc -std=c99 -Wall -Wextra original.c -o original && ./original
-
+Tested on OnlineGDB (GCC) with flags -std=c99 -Wall -Wextra.
 Files:
 - original.c: starter code, O(n^2) time, O(n) space
 - optimized_time.c: one-pass solution, O(n) time, O(1) space
