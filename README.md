@@ -2,6 +2,7 @@
 # CE101 - LeetCode 121: Best Time to Buy and Sell Stock
 student name: Fahad Muhammed 
 student no:230513697
+GitHub respository:https://github.com/mohfahadd890-sys/CE101-HOME-WORK-
 Problem: https://leetcode.com/problems/best-time-to-buy-and-sell-stock/
 
 Compile and run:
